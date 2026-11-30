@@ -34,7 +34,7 @@ const projects = [
       date: "In active development"
     },
     title: "Mechanoccult",
-    subtitle: "Typing & Deck-building PVP game",
+    subtitle: "Competitive 1v1 typing and deck-building game",
     description:
       `Mechanoccult is a competitive 1v1 first-person <b>typing game</b> with <b>deck-building</b> mechanics, in which
       players take on the role of cultists attempting to summon their deity before their opponent. 
@@ -70,7 +70,7 @@ const projects = [
       date: "2026"
     },
     title: "La Cacharrera",
-    subtitle: "Telemarketer simulator with AI powered NPCs",
+    subtitle: "Telemarketer simulator with AI-powered NPCs",
     description:
       `La Cacharrera is a <b>telemarketer simulator</b> that puts players in the shoes of an online salesperson 
       who must call customers to sell products from the online store <i>LaCacharrera.es</i>. The player's main objective is to survive as many workdays
@@ -103,7 +103,7 @@ const projects = [
       date: "2026"
     },
     title: "Patterns",
-    subtitle: "Programming pattern-based escape room",
+    subtitle: "Escape room built around software design patterns",
     description:
       `Patterns is an <b>escape room</b> built entirely around <b>software design patterns</b>, 
       every puzzle being a working implementation of the one it teaches.
@@ -135,7 +135,7 @@ const projects = [
       date: "2025"
     },
     title: "ARTabletop",
-    subtitle: "Bring your favorite tabletop games to life with augmented reality",
+    subtitle: "Augmented reality app for creating and playing tabletop games",
     description:
       `This lightweight Android app lets users turn any surface into a game board using <b>augmented reality</b>. 
       Simply printing a few markers and using a phone’s camera can unlock endless possibilities. 
@@ -310,7 +310,7 @@ const projects = [
       date: "2026"
     },
     title: "Articulated Rigid Bodies",
-    subtitle: "Simulation of articulated rigid bodies connected through point constraints in Unity",
+    subtitle: "Simulation of articulated rigid bodies with point constraints in Unity",
     description:
       `Simulation of articulated rigid bodies in Unity, where rigid bodies are connected through <b>point constraints</b>. 
       The project implements three different ways of integrating and solving the dynamics, making it possible to compare how 
@@ -340,7 +340,7 @@ const projects = [
       date: "2026"
     },
     title: "Nori Path Tracer",
-    subtitle: "Path tracing techniques implemented in C++ with Nori",
+    subtitle: "Path tracing techniques in C++ with Nori",
     description:
       `CPU path tracer developed in C++ on top of the Nori educational rendering framework, implementing and studying 
       <b>Monte Carlo</b> techniques for physically based rendering and global illumination. The project was developed incrementally, 
@@ -391,7 +391,7 @@ const projects = [
       date: "2025"
     },
     title: "Algorithms with Meshes",
-    subtitle: "Structures and algorithms with triangle meshes in C++",
+    subtitle: "Triangle mesh structures and algorithms in C++",
     description:
       `Collection of algorithms with triangle meshes, written in C++ and organized as four Visual Studio projects. 
       They cover mesh statistics, boundary detection with distance fields, and UV parameterization using barycentric mapping,
@@ -416,7 +416,7 @@ const projects = [
       date: "2025"
     },
     title: "Tracking & Stereoscopy",
-    subtitle: "Tracking and stereoscopy in C++ using ArUco libraries",
+    subtitle: "Marker-based tracking and stereoscopic rendering in C++ with ArUco",
     description:
       `<b>Marker-based tracking</b> and <b>stereoscopic rendering</b> project written in C++ with OpenGL, OpenCV and ArUco. 
       ArUco markers are detected by the webcam and tracked to control the position and rotation of the virtual camera. 
@@ -442,7 +442,7 @@ const projects = [
       date: "2026"
     },
     title: "Parallel Box-Filtering",
-    subtitle: "GPU image filtering project implemented in C++ with CUDA",
+    subtitle: "GPU image filtering in C++ with CUDA",
     description:
       `GPU image filtering project written in <b>CUDA</b>. It applies convolution filters to images and chains several kernels to build a 
       complete Canny Edge Detector, with support for individual filters. This project was also used to explore how techniques such as constant memory, 
@@ -467,7 +467,7 @@ const projects = [
       date: "2026"
     },
     title: "Parallel Tone Mapping",
-    subtitle: "Parallel image tone mapping with CUDA",
+    subtitle: "GPU-based HDR tone mapping in C++ with CUDA",
     description:
       `GPU implementation of the histogram-based stage of HDR tone mapping, written with <b>CUDA</b>. 
       Given the log-luminance of an image, it computes the cumulative distribution function (CDF) used to remap luminance values.`,
@@ -544,9 +544,9 @@ const projects = [
       date: "2025"
     },
     title: "Emoji Classifier",
-    subtitle: "Emoji classification in Python using a Convolutional Neural Network",
+    subtitle: "Emoji classification with a convolutional neural network in Python",
     description:
-      `<b>Convolutional Neural Network</b> built with PyTorch to classify emoji images into five categories: airplanes, birds, boats, rabbits 
+      `<b>Convolutional neural network</b> built with PyTorch to classify emoji images into five categories: airplanes, birds, boats, rabbits 
       and felines. The dataset is small and the final test set is private, so the focus of the project is on reducing overfitting and 
       training a network that generalizes rather than memorizes.
       <br><br>
@@ -573,7 +573,7 @@ const projects = [
       date: "2024"
     },
     title: "The Other Side",
-    subtitle: "Navigate with sound and solve puzzles",
+    subtitle: "Horror game where sound is the only way to navigate",
     description:
       `A <b>horror</b> and <b>suspense</b> game in which the player must solve puzzles by alternating between 
       reality and <i>The Other Side</i>; a dark realm where <b>sound is the only way to navigate</b>.
@@ -606,7 +606,7 @@ const projects = [
       date: "2024"
     },
     title: "Regrets & Complaints",
-    subtitle: "A game about life, time, regrets & complaints",
+    subtitle: "Narrative game about life, time, regrets and complaints",
     description:
       `Regrets & Complaints is a purely <b>narrative experience</b> that explores the <b>relentless passage of time</b>, 
       depicting how different characters grow, age, and eventually die amid regrets and complaints. 
@@ -639,7 +639,7 @@ const projects = [
       date: "2022"
     },
     title: "Kuko",
-    subtitle: "My very first Unity project",
+    subtitle: "2D pixel art platformer, first project in Unity",
     description:
       `Kuko is a 2D pixel art <b>platformer</b> where the player controls a baby dragon lost in a cave inhabited 
       by evil humans who want to hunt him down.
@@ -671,7 +671,7 @@ const projects = [
       date: "2022"
     },
     title: "Julián.",
-    subtitle: "My very first game and jam participation",
+    subtitle: "Graphic adventure, first game and game jam entry",
     description:
       `Julián is a young man notable for his lack of a sense of danger and his passion for Real Betis football club, who is kidnapped
       just before a Real Madrid vs. Betis match. To escape, he is forced to complete a series of challenges governed by three rules.
@@ -737,7 +737,7 @@ const projects = [
       date: "2024"
     },
     title: "Indie Studio Simulator",
-    subtitle: "Living colony simulation using FSMs, Behavior Trees & Utility Systems",
+    subtitle: "Living colony simulation using FSMs, Behavior Trees and Utility Systems",
     description:
       `Indie Studio Simulator is a <b>simulation</b> of an indie game development studio designed as a living colony, where 
       different agents interact with each other to create a dynamic environment. 
@@ -769,7 +769,7 @@ const projects = [
       date: "2024"
     },
     title: "Cuestión de Piños",
-    subtitle: "Narrative-driven video game in virtual reality",
+    subtitle: "Multi-perspective narrative game in virtual reality",
     description:
       `Cuestión de Piños is a <b>multi-perspective VR game</b> following the handsome but self-conscious Mario Trespiños in his search for love. 
       Experience his story across three chapters, each played through a different character's eyes.
@@ -799,7 +799,7 @@ const projects = [
       date: "2025"
     },
     title: "Skyline Express",
-    subtitle: "Endless Runner for Android with AR features",
+    subtitle: "Endless runner for Android with AR features",
     description:
       `Skyline Express: Totally Accurate And Reliable Flying Train Service Simulator is an <b>endless runner</b> for Android in which players control
       a flying train. The main objective is to fly endlessly through the sky while dodging obstacles and collecting coal coins,
@@ -892,7 +892,7 @@ const projects = [
       date: "2023"
     },
     title: "Trouble in NPC Town",
-    subtitle: "Asymmetric 2-player online browser game made with Phaser",
+    subtitle: "Asymmetric two-player online browser game with Phaser",
     description:
       `Two-player <b>hide-and-seek</b> browser game made with Phaser, where one player pretends to be an NPC and the other has to find and shoot them. 
       The game uses a Spring Boot server with a <b>REST API</b> for user accounts and <b>WebSockets</b> for the real-time game logic.`,
@@ -922,7 +922,7 @@ const projects = [
       date: "2022"
     },
     title: "Game of Life",
-    subtitle: "Own implementation of Conway's Game of Life in JavaScript",
+    subtitle: "Conway's Game of Life in JavaScript",
     description:
       `Interactive implementation of John Conway's Game of Life in JavaScript, drawn on an HTML canvas. The world is a square 
       grid of cells that live or die in each step according to the number of living neighbors they have.`,
@@ -945,11 +945,11 @@ const projects = [
       type: "game",
       date: "2022"
     },
-    title: "Space Invaders in Own Game Engine",
-    subtitle: "Space Invaders implemented in a custom, simple game engine developed in C++",
+    title: "Space Invaders in Custom Game Engine",
+    subtitle: "Space Invaders on a custom game engine in C++",
     description:
       `A very small and simple game engine written in C++ with OpenGL and GLUT, used to build a simplified 
-      custom implementation of Space Invaders. The engine provides a scene system, an .obj model loader and a 
+      custom implementation of <i>Space Invaders</i>. The engine provides a scene system, an .obj model loader and a 
       fixed-timestep game loop, while the game itself is implemented as a set of scripts that use the engine.`,
     template: "Games",
     details: {
@@ -976,9 +976,9 @@ const projects = [
       date: "2023"
     },
     title: "Arkanoid in Assembly",
-    subtitle: "Simplified Arkanoid clone written in MIPS assembly",
+    subtitle: "Simplified Arkanoid clone in MIPS assembly",
     description:
-      `Simplified Arkanoid clone written in MIPS assembly for the MARS 4.5 simulator. The game is drawn on the <i>Bitmap 
+      `Simplified <i>Arkanoid</i> clone written in MIPS assembly for the MARS 4.5 simulator. The game is drawn on the <i>Bitmap 
       Display</i> and controlled through the <i>Keyboard and Display MMIO Simulator</i>.`,
     template: "Games",
     details: {
@@ -1002,7 +1002,7 @@ const projects = [
       date: "2022"
     },
     title: "Bingo Simulator",
-    subtitle: "Bingo simulator developed in Java",
+    subtitle: "Bingo simulator with data structures built from scratch in Java",
     description:
       `This bingo simulator was developed in Java for a first-year data structures course, with all its <b>data structures implemented from scratch</b>, 
       without relying on built-in collection classes or external packages, which are then used to simulate complete bingo games for 2 to 4 players.
@@ -1032,7 +1032,7 @@ const projects = [
       date: "2021"
     },
     title: "Physics Simulations",
-    subtitle: "Set of physics simulations using Processing",
+    subtitle: "Collection of physics simulations in Processing",
     description:
       `Collection of physics simulations for the course Physics in Video Games, implemented in Processing (Java mode). 
       Each sketch focuses on a different family of techniques: numerical integration, mass-spring systems, 
