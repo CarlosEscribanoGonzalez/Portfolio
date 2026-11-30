@@ -34,13 +34,15 @@ const projects = [
       date: "In active development"
     },
     title: "Mechanoccult",
-    subtitle: "Typing & Deckbuilding PVP game",
+    subtitle: "Typing & Deck-building PVP game",
     description:
-      `<b>Mechanoccult</b> is a competitive 1v1 typing game with deckbuilding mechanics. 
-      Play as a cultist attempting to summon your deity before your opponent. <br><br> 
-      The core gameplay blends the agility of <i>typing games</i> with the tactical depth of a <i>deck-builder</i>. 
-      As you recite the ritual to summon your deity, you must manage your corruption level and cast strategic spells to sabotage your rival, 
-      alter their text, or protect yourself from their attacks in real time.`,
+      `Mechanoccult is a competitive 1v1 first-person <b>typing game</b> with <b>deck-building</b> mechanics, in which
+      players take on the role of cultists attempting to summon their deity before their opponent. 
+      <br><br> 
+      The core gameplay blends the agility of typing games with the tactical depth of a deck-builder. 
+      As players recite the ritual to summon their deity, they must manage their corruption level and cast strategic spells 
+      to sabotage their rival, disrupt their typing, or protect themselves from incoming attacks in real time. 
+      A match can be won either by completing the ritual first or by defeating the opponent through spellcasting.`,
     template: "Games",
       details: {
       Language: "English",
@@ -70,11 +72,11 @@ const projects = [
     title: "La Cacharrera",
     subtitle: "Telemarketer simulator with AI powered NPCs",
     description:
-      `<b>La Cacharrera</b> is a telemarketer simulator that puts the player in the shoes of an online salesperson, 
-      who must call customers to sell products from the online store LaCacharrera.es. Player's main objective is to survive as many workdays
+      `La Cacharrera is a <b>telemarketer simulator</b> that puts players in the shoes of an online salesperson 
+      who must call customers to sell products from the online store <i>LaCacharrera.es</i>. The player's main objective is to survive as many workdays
       as possible without going bankrupt due to insufficient sales or getting fired.
       <br><br>
-      NPCs are powered by generative AI technologies and driven by personality algorithms, making each playthrough feel unique.
+      NPCs are <b>powered by generative AI</b> technologies and driven by personality algorithms, making each playthrough feel unique.
       This game is a demo built to showcase <i>Conversational NPCs</i>, a tool developed for Unity that gives any agent conversational 
       capabilities. There are plans to commercialize this tool on the Unity Asset Store in the near future.`,
     template: "Games",
@@ -103,12 +105,12 @@ const projects = [
     title: "Patterns",
     subtitle: "Programming pattern-based escape room",
     description:
-      `<b>Patterns</b> is an escape room built entirely around software design patterns, 
+      `Patterns is an <b>escape room</b> built entirely around <b>software design patterns</b>, 
       every puzzle being a working implementation of the one it teaches.
       After completing all the puzzles, the player is shown a breakdown of the patterns: 
       how they work, why they matter, and an analogy that reframes them in a way he won't forget.
       <br><br>
-      The deeper player gets, the stranger those analogies start to feel. What begins as a 
+      The deeper the player gets, the stranger those analogies start to feel. What begins as a 
       clean lesson in software architecture slowly curdles into something else entirely.`,
     template: "Games",
     details: {
@@ -135,19 +137,18 @@ const projects = [
     title: "ARTabletop",
     subtitle: "Bring your favorite tabletop games to life with augmented reality",
     description:
-      `This lightweight Android app lets you turn any surface into a game board using augmented reality. 
-      Just print a few markers and use your phone’s camera to unlock endless possibilities. 
+      `This lightweight Android app lets users turn any surface into a game board using <b>augmented reality</b>. 
+      Simply printing a few markers and using a phone’s camera can unlock endless possibilities. 
       <br><br>
       <b>Create your own tabletop games</b>.
-      With ARTabletop’s built-in game editor, you can design your own games using images, text, 3D models, and customized settings. 
-      No technical knowledge needed. No limits. You set the rules.
+      With ARTabletop’s built-in game editor, users can design their own games using images, text, 3D models, and customized settings. 
+      No technical knowledge required.
       <br><br>
       <b>Explore, share, improve</b>.
-      Share your creations with friends and download theirs. Edit your saved games anytime or enjoy them as they are.
+      Users can share their creations with friends and download games created by others. Saved games can be edited at any time or enjoyed as they are.
       <br><br>
       <b>Play online or offline</b>.
-      Take your games with you. Whether you're at home, with friends, or on the go, 
-      ARTabletop lets you enjoy your favorite games in both online and offline sessions.`,
+      Games can be enjoyed anywhere, whether at home, with friends, or on the go, in both online and offline sessions.`,
     template: "Apps",
     details: {
       Language: "English",
@@ -171,11 +172,11 @@ const projects = [
       date: "2026"
     },
     title: "Rendering Techniques",
-    subtitle: "Real-time rendering techiques in Vulkan on a deferred pipeline",
+    subtitle: "Real-time rendering techniques in Vulkan on a deferred pipeline",
     description:
-      `Implementation of several core features commonly found in real-time rendering engines using C++ and the Vulkan graphics API. 
-      The techniques were integrated into a deferred rendering pipeline, with a particular focus on shadow generation.
-      Features include:
+      `Implementation of several core features commonly found in real-time rendering engines using C++ and the <b>Vulkan</b> graphics API. 
+      These features were integrated into a <b>deferred rendering pipeline</b>, with a particular focus on <b>shadow generation</b>.
+      Implemented features include:
       <ul>
       <li>Ambient occlusion</li>
       <li>Anti-aliasing</li>
@@ -210,14 +211,14 @@ const projects = [
     subtitle: "Real-time rendering engine in OpenGL",
     description:
       `A custom real-time rendering engine built from scratch in C++ and <b>OpenGL</b>. 
-      The engine runs a deferred shading pipeline with a forward-rendering fallback, 
+      The engine runs a <b>deferred shading pipeline</b> with a forward-rendering fallback, 
       organizing scenes as hierarchical scene graphs with support for multiple cameras, both FPS-style and orbital. 
       VAOs and shader programs are cached and reused across objects that share them, avoiding redundant GPU state changes.
       <br><br>
-      Lighting is physically based, implementing the full <i>Disney 2012 BRDF</i> alongside directional and spot lights with realistic distance 
-      and window-function attenuation, complemented by other features as bump mapping and distance fog.
+      Lighting is <b>physically based</b>, implementing the full <i>Disney 2012 BRDF</i> alongside directional and spot lights with realistic distance 
+      and window-function attenuation, complemented by other features such as bump mapping and distance fog.
       <br><br>
-      On top of that, multiple post-processing effects can be easily configured and stacked: 
+      On top of that, multiple <b>post-processing</b> effects can be easily configured and stacked: 
       bloom, depth-of-field, motion blur, Sobel, Gaussian blur...`,
     template: "Graphics",
     details: {
@@ -245,8 +246,8 @@ const projects = [
     title: "Graphics Pipeline Stages",
     subtitle: "Geometry, tessellation and compute shaders in Unity",
     description:
-      `Unity project (Built-in Render Pipeline) built to explore the different stages of the graphics pipeline in HLSL, 
-      with special emphasis on geometry, tessellation and compute shaders. The result is an interactive sunset island 
+      `Unity project (Built-in Render Pipeline) built to explore the different stages of the graphics pipeline in <b>HLSL</b>, 
+      with special emphasis on <b>geometry</b>, <b>tessellation</b> and <b>compute shaders</b>. The result is an interactive sunset island 
       with the following features:
       <ul>
       <li>Billboard entities with movement controlled via compute shaders</li>
@@ -279,9 +280,16 @@ const projects = [
     title: "Mass-Spring Systems & Cloth Simulation",
     subtitle: "Physically based simulation of mass-spring systems and cloth in Unity",
     description:
-      `Physically based simulation of mass-spring systems in Unity (C#), from simple node-and-spring setups to full cloth built 
-      from triangle meshes. It implements several explicit and implicit integration methods on top of a common multidimensional 
-      state formulation, so their stability and behavior can be compared directly.`,
+      `Physically based simulation of mass-spring systems in Unity, from simple node-and-spring setups to full cloth built 
+      from triangle meshes. It implements several <b>explicit and implicit integration methods</b> on top of a common multidimensional 
+      state formulation, so their stability and behavior can be compared directly:
+      <ul>
+      <li>Explicit Euler</li>
+      <li>Symplectic Euler</li>
+      <li>Midpoint</li>
+      <li>Verlet</li>
+      <li>Implicit Euler</li>
+      </ul>`,
     template: "Software",
     details: {
       "Programming Language": "C#",
@@ -304,7 +312,7 @@ const projects = [
     title: "Articulated Rigid Bodies",
     subtitle: "Simulation of articulated rigid bodies connected through point constraints in Unity",
     description:
-      `Simulation of articulated rigid bodies in Unity (C#), where rigid bodies are connected through point constraints. 
+      `Simulation of articulated rigid bodies in Unity, where rigid bodies are connected through <b>point constraints</b>. 
       The project implements three different ways of integrating and solving the dynamics, making it possible to compare how 
       each one handles constraints in terms of stability and behavior.
       <ul>
@@ -335,8 +343,9 @@ const projects = [
     subtitle: "Path tracing techniques implemented in C++ with Nori",
     description:
       `CPU path tracer developed in C++ on top of the Nori educational rendering framework, implementing and studying 
-      Monte Carlo techniques for physically based rendering and global illumination. The project was developed incrementally, 
-      from sampling and direct lighting to a full path tracer with next-event estimation, multiple importance sampling and microfacet materials.`,
+      <b>Monte Carlo</b> techniques for physically based rendering and global illumination. The project was developed incrementally, 
+      from sampling and direct lighting to a full path tracer with next-event estimation, 
+      multiple importance sampling and microfacet materials.`,
     template: "Graphics",
     details: {
       "Programming Language": "C++",
@@ -357,9 +366,9 @@ const projects = [
       date: "2026"
     },
     title: "Eulerian Fluid Simulation",
-    subtitle: "2D simulation of an eulerian fluid (gas) in C++",
+    subtitle: "2D simulation of an Eulerian fluid (gas) in C++",
     description:
-      `Implementation of a 2D eulerian fluid simulator that solves the incompressible Navier-Stokes equations on a staggered (MAC) grid, 
+      `Implementation of a 2D Eulerian fluid simulator that solves the incompressible <b>Navier-Stokes</b> equations on a staggered (MAC) grid, 
       written in C++. Each time step handles the terms of the equations one at a time: advection, external forces, viscosity and a 
       pressure projection that makes the fluid incompressible. Colored ink is advected along the fluid to visualize the flow.`,
     template: "Software",
@@ -409,7 +418,7 @@ const projects = [
     title: "Tracking & Stereoscopy",
     subtitle: "Tracking and stereoscopy in C++ using ArUco libraries",
     description:
-      `Marker-based tracking and stereoscopic rendering project written in C++ with OpenGL, OpenCV and ArUco. 
+      `<b>Marker-based tracking</b> and <b>stereoscopic rendering</b> project written in C++ with OpenGL, OpenCV and ArUco. 
       ArUco markers are detected by the webcam and tracked to control the position and rotation of the virtual camera. 
       <br><br>
       The scene can be rendered in stereo using two different methods, <i>toe-in</i> and <i>off-axis</i>, with red/blue anaglyph filters.`,
@@ -432,11 +441,11 @@ const projects = [
       type: "graphics",
       date: "2026"
     },
-    title: "Paralell Box-Filtering",
-    subtitle: "GPU image box-filtering project implemented in C++ with CUDA",
+    title: "Parallel Box-Filtering",
+    subtitle: "GPU image filtering project implemented in C++ with CUDA",
     description:
-      `GPU image box-filtering project written in CUDA. It applies convolution filters to images and chains several kernels to build a 
-      complete Canny Edge Detector, with support for individual filters. It's also used to measure how techniques such as constant memory, 
+      `GPU image filtering project written in <b>CUDA</b>. It applies convolution filters to images and chains several kernels to build a 
+      complete Canny Edge Detector, with support for individual filters. This project was also used to explore how techniques such as constant memory, 
       shared memory and block size affect performance.`,
     template: "Graphics",
     details: {
@@ -457,10 +466,10 @@ const projects = [
       type: "graphics",
       date: "2026"
     },
-    title: "Paralell Tone Mapping",
+    title: "Parallel Tone Mapping",
     subtitle: "Parallel image tone mapping with CUDA",
     description:
-      `GPU implementation of the histogram-based stage of HDR tone mapping, written in CUDA. 
+      `GPU implementation of the histogram-based stage of HDR tone mapping, written with <b>CUDA</b>. 
       Given the log-luminance of an image, it computes the cumulative distribution function (CDF) used to remap luminance values.`,
     template: "Graphics",
     details: {
@@ -537,11 +546,11 @@ const projects = [
     title: "Emoji Classifier",
     subtitle: "Emoji classification in Python using a Convolutional Neural Network",
     description:
-      `Convolutional Neural Network built in PyTorch to classify emoji images into five categories: airplanes, birds, boats, rabbits 
+      `<b>Convolutional Neural Network</b> built with PyTorch to classify emoji images into five categories: airplanes, birds, boats, rabbits 
       and felines. The dataset is small and the final test set is private, so the focus of the project is on reducing overfitting and 
       training a network that generalizes rather than memorizes.
       <br><br>
-      The results obtained were satisfactory, reaching 0.1 validation loss and 95% accuracy in the best runs.`,
+      The results obtained were satisfactory, reaching 0.1 validation loss and 95% accuracy in its best runs.`,
     template: "Software",
     details: {
       "Programming Language": "Python",
@@ -566,12 +575,16 @@ const projects = [
     title: "The Other Side",
     subtitle: "Navigate with sound and solve puzzles",
     description:
-      `A horror and suspense game in which the player must solve puzzles by alternating between 
-      reality and <b>"the other side"</b>; a dark realm where they can only navigate by sound.`,
+      `A <b>horror</b> and <b>suspense</b> game in which the player must solve puzzles by alternating between 
+      reality and <i>The Other Side</i>; a dark realm where <b>sound is the only way to navigate</b>.
+      <br><br>
+      However, sound comes at a cost: unseen threats lurking in this realm can hear the player, 
+      making every movement a risk. The player must carefully balance the need to make noise to 
+      find their way with the danger of attracting unwanted attention.`,
     template: "Games",
     details: {
       Language: "Spanish",
-      Genre: "Puzzle, Suspense",
+      Genre: "Horror, Suspense",
       "Release Date": "October 27, 2024",
       "Jam Duration": "20 days",
       "Ranking Obtained": "Third",
@@ -595,7 +608,7 @@ const projects = [
     title: "Regrets & Complaints",
     subtitle: "A game about life, time, regrets & complaints",
     description:
-      `<b>Regrets & Complaints</b> is a purely narrative experience that explores the relentless passage of time, 
+      `Regrets & Complaints is a purely <b>narrative experience</b> that explores the <b>relentless passage of time</b>, 
       depicting how different characters grow, age, and eventually die amid regrets and complaints. 
       It emphasizes storytelling and character development within the constraints of time.`,
     template: "Games",
@@ -628,9 +641,10 @@ const projects = [
     title: "Kuko",
     subtitle: "My very first Unity project",
     description:
-      `<b>Kuko</b> is a 2D pixel art platformer where the player controls a baby dragon lost in a cave inhabited 
+      `Kuko is a 2D pixel art <b>platformer</b> where the player controls a baby dragon lost in a cave inhabited 
       by evil humans who want to hunt him down.
-      <br><br>This game is my first project in Unity, which allowed me to learn the engine's most basic aspects on my own.`,
+      <br><br>
+      This game is my first project in Unity, which allowed me to learn the engine's most basic aspects on my own.`,
     template: "Games",
     details: {
       Language: "English",
@@ -661,7 +675,8 @@ const projects = [
     description:
       `Julián is a young man notable for his lack of a sense of danger and his passion for Real Betis football club, who is kidnapped
       just before a Real Madrid vs. Betis match. To escape, he is forced to complete a series of challenges governed by three rules.
-      <br><br>Will he manage to break free and make it back in time for the game?`,
+      <br><br>
+      Will he manage to break free and make it back in time for the game?`,
     template: "Games",
     details: {
       Language: "Spanish",
@@ -691,11 +706,11 @@ const projects = [
     title: "KO Cube",
     subtitle: "Top-down 3v3 multiplayer hero shooter",
     description:
-      `<b>KO Cube</b> is a competitive 3v3 hero shooter where players battle across three game modes: 
+      `KO Cube is a competitive 3v3 <b>hero shooter</b> where players battle across three game modes: 
       <i>Hotzone</i>, <i>Team Deathmatch</i>, and <i>Capture the Flag</i>, with two maps for each mode. 
       <br><br>
       The game features six unique characters, each with a passive ability, basic attack and an ultimate ability. Characters are divided into three 
-      playstyles: <i>Tank</i>, <i>DPS</i>, and <i>Healer</i>, with three different skins per character available for purchase in the store.`,
+      playstyles: Tank, DPS, and Healer, with three different skins per character available for purchase in the store.`,
     template: "Games",
     details: {
       Language: "Spanish",
@@ -724,11 +739,11 @@ const projects = [
     title: "Indie Studio Simulator",
     subtitle: "Living colony simulation using FSMs, Behavior Trees & Utility Systems",
     description:
-      `<b>Indie Studio Simulator</b> is a simulation of an indie game development studio designed as a living colony, where 
-      different characters interact with each other to create a dynamic environment. 
+      `Indie Studio Simulator is a <b>simulation</b> of an indie game development studio designed as a living colony, where 
+      different agents interact with each other to create a dynamic environment. 
       <br><br>
       The project focuses on implementing AI systems capable of generating autonomous behaviors and emergent situations using
-      <i>Finite State Machines</i>, <i>Behavior Trees</i> and <i>Utility Systems</i>`,
+      <b>Finite State Machines</b>, <b>Behavior Trees</b> and <b>Utility Systems</b>.`,
     template: "Games",
     details: {
       Language: "English",
@@ -756,10 +771,10 @@ const projects = [
     title: "Cuestión de Piños",
     subtitle: "Narrative-driven video game in virtual reality",
     description:
-      `<b>Cuestión de Piños</b> is a multi-perspective VR game following the handsome but self-conscious Mario Trespiños in his search for love. 
+      `Cuestión de Piños is a <b>multi-perspective VR game</b> following the handsome but self-conscious Mario Trespiños in his search for love. 
       Experience his story across three chapters, each played through a different character's eyes.
       <br><br> 
-      Your choices shape the plot and lead to multiple endings. Will Mario find love, or a cold and cruel fate?`,
+      The player's choices shape the plot and lead to multiple endings. Will Mario find love, or a cold and cruel fate?`,
     template: "Games",
     details: {
       Language: "Spanish",
@@ -786,12 +801,12 @@ const projects = [
     title: "Skyline Express",
     subtitle: "Endless Runner for Android with AR features",
     description:
-      `<b>Skyline Express: Totally Accurate And Reliable Flying Train Service Simulator</b> is an endless runner in which players control
+      `Skyline Express: Totally Accurate And Reliable Flying Train Service Simulator is an <b>endless runner</b> for Android in which players control
       a flying train. The main objective is to fly endlessly through the sky while dodging obstacles and collecting coal coins,
       which can be used to buy skins. 
       <br><br>
       The game features three different game modes: <i>Gyro Mode</i>, in which the train is controlled using the phone's gyroscope, 
-      <i>Head Mode</i>, in which players control the train by tilting their head (via face tracking), and <i>Machinist Mode</i>,
+      <i>Head Mode</i>, in which players control the train by tilting their head (via <b>face tracking</b>), and <i>Machinist Mode</i>,
       which sets the camera to the machinist's point of view and adds vertical movement (also via the gyroscope).`,
     template: "Games",
     details: {
@@ -821,11 +836,11 @@ const projects = [
     title: "Missile Rally",
     subtitle: "Multiplayer racing game for up to four players",
     description:
-      `<b>Missile Rally</b> is a multiplayer racing game for up to 4 players, where players can create a lobby,
+      `Missile Rally is a <b>multiplayer racing game</b> for up to 4 players where players can create a lobby,
       invite their friends and fight for first place over a number of laps. 
       <br><br>
       It is my first multiplayer project in Unity,
-      built with the <i>Netcode for GameObjects</i> framework and <i>Unity Relay</i>, using a listen server architecture.`,
+      built with the Netcode for GameObjects framework and Unity Relay, using a listen server architecture.`,
     template: "Games",
     details: {
       Language: "English",
@@ -852,10 +867,10 @@ const projects = [
     title: "Pathfinding & Reinforcement Learning",
     subtitle: "Q-Learning, A* and Horizon Search in Unity",
     description:
-      `Unity project with two AI practices:
+      `Unity project featuring two AI implementations:
       <ul>
-      <li>Reinforcement learning with Q-Learning: a pre-trained agent avoids getting caught by an NPC that chases him</li>
-      <li>Pathfinding with A* and a Horizon Search: maze solver with enemies that have to be caught before exiting the maze</li>
+      <li><b>Reinforcement learning with Q-Learning</b>: a pre-trained agent avoids being caught by an NPC that chases him</li>
+      <li><b>Pathfinding with A* and a Horizon Search</b>: an agent navigates a maze to catch enemies before reaching the exit.</li>
       </ul>`,
     template: "Software",
     details: {
@@ -879,7 +894,7 @@ const projects = [
     title: "Trouble in NPC Town",
     subtitle: "Asymmetric 2-player online browser game made with Phaser",
     description:
-      `Asymmetric 2-player browser game made with Phaser, where one player pretends to be an NPC and the other has to find and shoot them. 
+      `Two-player <b>hide-and-seek</b> browser game made with Phaser, where one player pretends to be an NPC and the other has to find and shoot them. 
       The game uses a Spring Boot server with a <b>REST API</b> for user accounts and <b>WebSockets</b> for the real-time game logic.`,
     template: "Games",
     details: {
@@ -933,9 +948,9 @@ const projects = [
     title: "Space Invaders in Own Game Engine",
     subtitle: "Space Invaders implemented in a custom, simple game engine developed in C++",
     description:
-      `Very small and simple game engine written in C++ with OpenGL and GLUT, on top of which a Space Invaders 
-      own simplified implementation has been built. The engine provides a scene system, an .obj model loader and a 
-      fixed-timestep game loop, while the game itself is implemented as a set of scripts that use it.`,
+      `A very small and simple game engine written in C++ with OpenGL and GLUT, used to build a simplified 
+      custom implementation of Space Invaders. The engine provides a scene system, an .obj model loader and a 
+      fixed-timestep game loop, while the game itself is implemented as a set of scripts that use the engine.`,
     template: "Games",
     details: {
       "Language": "English",
@@ -963,8 +978,8 @@ const projects = [
     title: "Arkanoid in Assembly",
     subtitle: "Simplified Arkanoid clone written in MIPS assembly",
     description:
-      `Simplified Arkanoid clone written in MIPS assembly for the MARS 4.5 simulator. The game is drawn on the Bitmap 
-      Display and controlled through the Keyboard and Display MMIO Simulator.`,
+      `Simplified Arkanoid clone written in MIPS assembly for the MARS 4.5 simulator. The game is drawn on the <i>Bitmap 
+      Display</i> and controlled through the <i>Keyboard and Display MMIO Simulator</i>.`,
     template: "Games",
     details: {
       "Genre": "Arcade",
@@ -989,8 +1004,8 @@ const projects = [
     title: "Bingo Simulator",
     subtitle: "Bingo simulator developed in Java",
     description:
-      `This bingo simulator was developed in Java for a first-year data structures course. All data structures are implemented from scratch, 
-      without relying on built-in collection classes or external packages, and are used to simulate complete bingo games for 2 to 4 players.
+      `This bingo simulator was developed in Java for a first-year data structures course, with all its <b>data structures implemented from scratch</b>, 
+      without relying on built-in collection classes or external packages, which are then used to simulate complete bingo games for 2 to 4 players.
       Developed data structures include:
       <ul>
       <li>List</li>
