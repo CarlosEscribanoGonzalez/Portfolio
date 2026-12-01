@@ -40,9 +40,10 @@ const projects = [
       players take on the role of cultists attempting to summon their deity before their opponent. 
       <br><br> 
       The core gameplay blends the agility of typing games with the tactical depth of a deck-builder. 
-      As players recite the ritual to summon their deity, they must manage their corruption level and cast strategic spells 
-      to sabotage their rival, disrupt their typing, or protect themselves from incoming attacks in real time. 
-      A match can be won either by completing the ritual first or by defeating the opponent through spellcasting.`,
+      As players recite the ritual to summon their deity, every correct letter earns them <b>ink</b>, a resource they can 
+      spend on casting strategic <b>spells</b> to protect themselves, disrupt their rival's typing or attack them in real time. 
+      Every mistake, however, raises their <b>corruption</b> level. A match can be won either by completing the ritual first 
+      or by making the opponent's corruption bar overflow, whether through spells or through their own typing mistakes.`,
     template: "Games",
       details: {
       Language: "English",
