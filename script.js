@@ -289,12 +289,12 @@ document.getElementById("gallery-next").addEventListener("click", () => showGall
 //Modal tags:
 const TAG_DIMENSIONS = ["academic", "type", "language", "date"];
 function renderModalTags(p) {
-  document.getElementById("modal-tags").innerHTML = TAG_DIMENSIONS
-    .flatMap((dim) => [].concat(p.categories[dim]).map((value) => {
-      const label = SORTS[dim].titles[value] ?? value;
-      return `<span class="tag tag-${dim}">${label}</span>`;
-    }))
-    .join("");
+  const tags = TAG_DIMENSIONS.flatMap((dim) => [].concat(p.categories[dim]).map((value) => {
+    const label = SORTS[dim].titles[value] ?? value;
+    return `<span class="tag tag-${dim}">${label}</span>`;
+  }));
+  if (p.featured) tags.unshift(`<span class="tag tag-featured">★ Featured</span>`);
+  document.getElementById("modal-tags").innerHTML = tags.join("");
 }
 
 //Project validation:
@@ -313,8 +313,8 @@ validateProjects();
 const IN_PROGRESS = "in active development";
 const SORTS = {
   academic: {
-    order: ["featured", "master", "jams", "degree"],
-    titles: { featured: "Featured", master: "Master's Degree", jams: "Game Jams", degree: "Bachelor's Degree" },
+    order: ["master", "jams", "degree"],
+    titles: { master: "Master's Degree", jams: "Game Jams", degree: "Bachelor's Degree" },
   },
   type: {
     order: ["game", "app", "graphics", "simulation", "other"],
@@ -334,8 +334,8 @@ function detailDate(p) {
   return Date.parse(p.details?.["Release Date"] ?? p.details?.["Date"]) || 0;
 }
 
-const BADGE_HEAD = ["unity", "c++", "cuda", "phaser", "javascript"];
-const BADGE_TAIL = ["assembly", "ags"];
+const BADGE_HEAD = ["unity", "phaser", "javascript", "c++", "cuda"];
+const BADGE_TAIL = ["assembly", "ags", "java", "processing"];
 function badgeRank(p) {
   const name = String(p.badge ?? "").replace(/\.\w+$/, "").toLowerCase();
   const find = (list) => list.findIndex((aliases) => [].concat(aliases).some((a) => name.includes(a)));
@@ -368,7 +368,7 @@ function renderProjects(dimension) {
   for (const key of getGroupKeys(dimension)) {
     const group = projects.filter((p) => p.categories[dimension] === key);
     if (dimension === "date") group.sort((a, b) => detailDate(b) - detailDate(a));
-    else if (dimension === "language" || dimension === "type") group.sort(byBadgeThenDate);
+    else group.sort(byBadgeThenDate);
     const wrapper = document.createElement("div");
     wrapper.className = "project-group";
     const title = document.createElement("h2");
@@ -396,5 +396,10 @@ sortSelect.addEventListener("change", () => {
 });
 
 //Render projects:
+renderSection(
+  document.getElementById("featured-grid"),
+  projects.filter((p) => p.featured)
+  .sort(byBadgeThenDate)
+);
 renderProjects(sortSelect.value);
 Promise.all(coverPromises).then(warmUpSecondImages);

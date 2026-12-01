@@ -98,8 +98,9 @@ body { margin: 0; font-family: sans-serif; }
 
 body.modal-open { overflow: hidden; }
 
-.modal-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.9rem 0; }
-.tag { padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; color: #fff; }
+.modal-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.9rem 0; align-items: center; }
+.tag { padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; color: #fff; display: inline-flex; align-items: center; line-height: 1.2; }
+.tag-featured { background: #f1c40f; color: #222; }
 .tag-academic { background: #6c5ce7; }
 .tag-type     { background: #0b8a8a; }
 .tag-language { background: #d35400; }

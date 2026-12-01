@@ -13,6 +13,7 @@
 *     type: ("game"|"app"|"graphics"|"simulation"|"other"),
 *     date: string
 *   },
+*   featured?: boolean,
 *   title: string,
 *   subtitle: string,
 *   folder?: string,
@@ -28,11 +29,12 @@ const projects = [
   { //MECHANOCCULT
     id: "mechanoccult",
     categories: {
-      academic: "featured",
+      academic: "master",
       language: "C#",
       type: "game",
       date: "In active development"
     },
+    featured: true,
     title: "Mechanoccult",
     subtitle: "Competitive 1v1 typing and deck-building game",
     description:
@@ -65,11 +67,12 @@ const projects = [
   { //LA CACHARRERA
     id: "la-cacharrera",
     categories: {
-      academic: "featured",
+      academic: "master",
       language: "C#",
       type: "game",
       date: "2026"
     },
+    featured: true,
     title: "La Cacharrera",
     subtitle: "Telemarketer simulator with AI-powered NPCs",
     description:
@@ -98,11 +101,12 @@ const projects = [
   { //PATTERNS
     id: "patterns",
     categories: {
-      academic: "featured",
+      academic: "master",
       language: "C#",
       type: "game",
       date: "2026"
     },
+    featured: true,
     title: "Patterns",
     subtitle: "Escape room built around software design patterns",
     description:
@@ -130,11 +134,12 @@ const projects = [
   { //ARTABLETOP
     id: "artabletop",
     categories: {
-      academic: "featured",
+      academic: "degree",
       language: "C#",
       type: "app",
       date: "2025"
     },
+    featured: true,
     title: "ARTabletop",
     subtitle: "Augmented reality app for creating and playing tabletop games",
     description:
@@ -167,11 +172,12 @@ const projects = [
   { //RENDERING TECHNIQUES
     id: "rendering-techniques",
     categories: {
-      academic: "featured",
+      academic: "master",
       language: "C++",
       type: "graphics",
       date: "2026"
     },
+    featured: true,
     title: "Rendering Techniques",
     subtitle: "Real-time rendering techniques in Vulkan on a deferred pipeline",
     description:
@@ -203,11 +209,12 @@ const projects = [
   { //RENDERING ENGINE
     id: "opengl-engine",
     categories: {
-      academic: "featured",
+      academic: "master",
       language: "C++",
       type: "graphics",
       date: "2026"
     },
+    featured: true,
     title: "Rendering Engine",
     subtitle: "Real-time rendering engine in OpenGL",
     description:
