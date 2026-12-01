@@ -1,50 +1,50 @@
 const TEMPLATES = /** @type {const} */ ({
     Games: [
-        "Language",
-        "Genre",
         "Status",
         "Release Date",
+        "Genre",
+        "Language",
+        "Jam Duration",
+        "Ranking Obtained",
+        "Showcased At",
         "Platform",
         "Engine",
         "Programming Language",
         "Frameworks",
         "Technologies",
-        "Jam Duration",
-        "Ranking Obtained",
-        "Showcased At",
         "Team Size",
         "My Role",
     ],
 
     Apps: [
-        "Language",
         "Status",
         "Release Date",
+        "Language",
         "Operating System",
         "Engine",
-        "Frameworks",
         "Programming Language",
+        "Frameworks",
         "Team Size",
         "My Role",
     ],
 
     Graphics: [
+        "Date",
         "Graphics API",
         "Programming Language",
         "Shading Language",
         "Technologies",
-        "Date",
         "Team Size",
-        "My Role"
+        "My Role",
     ],
 
     Software: [
+        "Date",
         "Programming Language",
         "Technologies",
-        "Date",
         "Team Size",
-        "My Role"
-    ], 
+        "My Role",
+    ],
 });
 
 /** @typedef {typeof TEMPLATES} Templates */

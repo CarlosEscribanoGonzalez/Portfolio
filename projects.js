@@ -957,7 +957,7 @@ const projects = [
       "Genre": "Shoot 'em up",
       "Programming Language": "C++",
       "Release Date": "November 23, 2022",
-      "Platform": "PC (cross-platform)",
+      "Platform": "PC",
       Engine: "Custom engine (C++)",
       Technologies: ["OpenGL", "GLUT", "GLEW"],
       "Team Size": "2"
@@ -985,7 +985,7 @@ const projects = [
       "Genre": "Arcade",
       "Programming Language": "Assembly",
       "Release Date": "May 23, 2023",
-      Platform: "PC (cross-platform)",
+      Platform: "PC",
       Technologies: "MARS 4.5 (MIPS simulator)"
     },
     links: [
