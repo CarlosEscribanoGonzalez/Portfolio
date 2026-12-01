@@ -221,9 +221,11 @@ async function openProjectModal(projectId) {
   renderModalTags(p);
 
   const fields = TEMPLATES[p.template] || Object.keys(p.details || {});
+  const hasValue = (v) => Array.isArray(v) ? v.length > 0 : Boolean(v);
+  const formatValue = (v) => Array.isArray(v) ? v.join(", ") : v;
   document.getElementById("modal-details").innerHTML = fields
-    .filter((f) => p.details && p.details[f])
-    .map((f) => `<li><strong>${f}:</strong> ${p.details[f]}</li>`)
+    .filter((f) => p.details && hasValue(p.details[f]))
+    .map((f) => `<li><strong>${f}:</strong> ${formatValue(p.details[f])}</li>`)
     .join("");
 
   const linksBox = document.getElementById("modal-links");
@@ -345,6 +347,11 @@ function badgeRank(p) {
 }
 const byBadgeThenDate = (a, b) => badgeRank(a) - badgeRank(b) || detailDate(b) - detailDate(a);
 
+const sortAlphabetically = (list) =>
+  [...list].sort((a, b) =>
+    a.replace(/<[^>]*>/g, "").localeCompare(b.replace(/<[^>]*>/g, ""), "en", { sensitivity: "base" })
+  );
+
 function getGroupKeys(dimension) {
   const { order } = SORTS[dimension];
   const present = new Set(projects.map((p) => p.categories[dimension]));
@@ -379,6 +386,10 @@ const sortSelect = document.getElementById("sort-select");
 let savedSort = null;
 try { savedSort = localStorage.getItem("sortBy"); } catch (e) {}
 if (savedSort && SORTS[savedSort]) sortSelect.value = savedSort;
+projects.forEach((p) => {
+  const t = p.details?.Technologies;
+  if (Array.isArray(t)) p.details.Technologies = sortAlphabetically(t);
+});
 sortSelect.addEventListener("change", () => {
   try { localStorage.setItem("sortBy", sortSelect.value); } catch (e) {}
   renderProjects(sortSelect.value);

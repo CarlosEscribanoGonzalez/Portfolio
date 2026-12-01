@@ -2,7 +2,7 @@
 /**
 * @typedef {{ [K in keyof Templates]: {
 *   template: K,
-*   details?: { [F in Templates[K][number]]?: string }
+*   details?: { [F in Templates[K][number]]?: string | string[] }
 * } }[keyof Templates]} TemplateDetails
 *
 * @typedef {{
@@ -87,7 +87,7 @@ const projects = [
       Platform: "Windows",
       Engine: "Unity",
       "Programming Language": "C#",
-      Technologies: "Whisper (STT), Gemini (LLM), ElevenLabs (TTS)"
+      Technologies: ["Whisper (STT)", "Gemini (LLM)", "ElevenLabs (TTS)"]
     },
     links: [
       { label: "View on Itch.io", url: "https://karesito.itch.io/la-cacharrera" }
@@ -192,7 +192,7 @@ const projects = [
       "Programming Language": "C++",
       "Shading Language": "GLSL",
       "Date": "May 20, 2026",
-      Technologies: "GLFW, GLM, ImGUI"
+      Technologies: ["GLFW", "GLM", "ImGUI"]
     },
     links: [
       { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Rendering-Techniques-in-Vulkan" }
@@ -226,7 +226,7 @@ const projects = [
       "Programming Language": "C++",
       "Shading Language": "GLSL",
       "Date": "January 01, 2026",
-      Technologies: "GLUT, GLEW, GLM, ImGUI"
+      Technologies: ["GLUT", "GLEW", "GLM", "ImGUI"]
     },
     links: [
       { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Rendering-Engine" }
@@ -280,7 +280,7 @@ const projects = [
     title: "Mass-Spring Systems & Cloth Simulation",
     subtitle: "Physically based simulation of mass-spring systems and cloth in Unity",
     description:
-      `Physically based simulation of mass-spring systems in Unity, from simple node-and-spring setups to full cloth built 
+      `Physically based simulation of mass-spring systems in Unity, from simple node and spring setups to full cloth built 
       from triangle meshes. It implements several <b>explicit and implicit integration methods</b> on top of a common multidimensional 
       state formulation, so their stability and behavior can be compared directly:
       <ul>
@@ -294,7 +294,7 @@ const projects = [
     details: {
       "Programming Language": "C#",
       "Date": "February 11, 2026",
-      Technologies: "Unity, Math.NET Numerics"
+      Technologies: ["Unity", "Math.NET Numerics"]
     },
     links: [
       { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Mass-Spring-Cloth-Simulation" }
@@ -324,7 +324,7 @@ const projects = [
     details: {
       "Programming Language": "C#",
       "Date": "March 02, 2026",
-      Technologies: "Unity, Math.NET Numerics"
+      Technologies: ["Unity", "Math.NET Numerics"]
     },
     links: [
       { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Articulated-Rigid-Bodies-in-Unity" }
@@ -426,7 +426,7 @@ const projects = [
     details: {
       "Programming Language": "C++",
       "Date": "November 30, 2025",
-      Technologies: "OpenCV, ArUco, OpenGL"
+      Technologies: ["OpenCV", "ArUco", "OpenGL"]
     },
     links: [
       { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Tracking-Stereoscopy" }
@@ -924,7 +924,7 @@ const projects = [
     title: "Game of Life",
     subtitle: "Conway's Game of Life in JavaScript",
     description:
-      `Interactive implementation of John Conway's Game of Life in JavaScript, drawn on an HTML canvas. The world is a square 
+      `Interactive implementation of John Conway's <i>Game of Life</i> in JavaScript, drawn on an HTML canvas. The world is a square 
       grid of cells that live or die in each step according to the number of living neighbors they have.`,
     template: "Software",
     details: {
@@ -959,7 +959,7 @@ const projects = [
       "Release Date": "November 23, 2022",
       "Platform": "PC (cross-platform)",
       Engine: "Custom engine (C++)",
-      Technologies: "OpenGL, GLUT, GLEW",
+      Technologies: ["OpenGL", "GLUT", "GLEW"],
       "Team Size": "2"
     },
     links: [
