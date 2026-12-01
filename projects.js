@@ -37,7 +37,7 @@ const projects = [
     subtitle: "Competitive 1v1 typing and deck-building game",
     description:
       `Mechanoccult is a competitive 1v1 first-person <b>typing game</b> with <b>deck-building</b> mechanics, in which
-      players take on the role of cultists attempting to summon their deity before their opponent. 
+      players take on the role of cultists racing to summon their deity before their opponent. 
       <br><br> 
       The core gameplay blends the agility of typing games with the tactical depth of a deck-builder. 
       As players recite the ritual to summon their deity, every correct letter earns them <b>ink</b>, a resource they can 
@@ -109,7 +109,7 @@ const projects = [
       `Patterns is an <b>escape room</b> built entirely around <b>software design patterns</b>, 
       every puzzle being a working implementation of the one it teaches.
       After completing all the puzzles, the player is shown a breakdown of the patterns: 
-      how they work, why they matter, and an analogy that reframes them in a way he won't forget.
+      how they work, why they matter, and an analogy that reframes them in a way they won't forget.
       <br><br>
       The deeper the player gets, the stranger those analogies start to feel. What begins as a 
       clean lesson in software architecture slowly curdles into something else entirely.`,
@@ -140,16 +140,16 @@ const projects = [
     description:
       `This lightweight Android app lets users turn any surface into a game board using <b>augmented reality</b>. 
       Simply printing a few markers and using a phone’s camera can unlock endless possibilities. 
-      <br><br>
-      <b>Create your own tabletop games</b>.
-      With ARTabletop’s built-in game editor, users can design their own games using images, text, 3D models, and customized settings. 
-      No technical knowledge required.
-      <br><br>
-      <b>Explore, share, improve</b>.
-      Users can share their creations with friends and download games created by others. Saved games can be edited at any time or enjoyed as they are.
-      <br><br>
-      <b>Play online or offline</b>.
-      Games can be enjoyed anywhere, whether at home, with friends, or on the go, in both online and offline sessions.`,
+      <ul>
+      <li><b>Custom tabletop games</b>:
+      with ARTabletop’s built-in game editor, users can design their own games using images, text, 3D models, and customized settings. 
+      No technical knowledge required.</li>
+      <li><b>Sharing and editing</b>:
+      users can share their creations with friends and download games created by others. Saved games can be 
+      edited at any time or enjoyed as they are.</li>
+      <li><b>Online and offline play</b>:
+      games can be enjoyed anywhere, whether at home, with friends, or on the go, in both online and offline sessions.</li>
+      </ul>`,
     template: "Apps",
     details: {
       Language: "English",
@@ -577,7 +577,7 @@ const projects = [
     subtitle: "Horror game where sound is the only way to navigate",
     description:
       `A <b>horror</b> and <b>suspense</b> game in which the player must solve puzzles by alternating between 
-      reality and <i>The Other Side</i>; a dark realm where <b>sound is the only way to navigate</b>.
+      reality and <i>The Other Side</i>: a dark realm where <b>sound is the only way to navigate</b>.
       <br><br>
       However, sound comes at a cost: unseen threats lurking in this realm can hear the player, 
       making every movement a risk. The player must carefully balance the need to make noise to 
@@ -708,7 +708,7 @@ const projects = [
     subtitle: "Top-down 3v3 multiplayer hero shooter",
     description:
       `KO Cube is a competitive 3v3 <b>hero shooter</b> where players battle across three game modes: 
-      <i>Hotzone</i>, <i>Team Deathmatch</i>, and <i>Capture the Flag</i>, with two maps for each mode. 
+      <i>Hotzone</i>, <i>Team Deathmatch</i>, and <i>Capture the Flag</i>, with two different maps for each mode. 
       <br><br>
       The game features six unique characters, each with a passive ability, basic attack and an ultimate ability. Characters are divided into three 
       playstyles: Tank, DPS, and Healer, with three different skins per character available for purchase in the store.`,
@@ -773,7 +773,7 @@ const projects = [
     subtitle: "Multi-perspective narrative game in virtual reality",
     description:
       `Cuestión de Piños is a <b>multi-perspective VR game</b> following the handsome but self-conscious Mario Trespiños in his search for love. 
-      Experience his story across three chapters, each played through a different character's eyes.
+      His story can be discovered across three chapters, each played through a different character's eyes.
       <br><br> 
       The player's choices shape the plot and lead to multiple endings. Will Mario find love, or a cold and cruel fate?`,
     template: "Games",
