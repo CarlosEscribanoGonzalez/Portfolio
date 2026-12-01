@@ -263,7 +263,7 @@ const projects = [
       "Date": "May 24, 2026",
       Technologies: "Unity",
       "Team Size": "2",
-      "My Role": "Sole Graphics Programmer"
+      "My Role": "Sole Programmer"
     },
     links: [
       { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Graphics-Pipeline-Stages-in-Unity" }
@@ -686,8 +686,8 @@ const projects = [
       "Jam Duration": "3 days",
       Platform: "Windows",
       Engine: "Adventure Game Studio",
-      "Team Size": "4",
-      "My Role": "Programmer & Narrative Designer"
+      "Team Size": "5",
+      "My Role": "Lead Programmer & Lead Narrative Designer"
     },
     links: [
       { label: "View on Itch.io", url: "https://guajiro0.itch.io/julian" }
@@ -818,7 +818,7 @@ const projects = [
       Engine: "Unity",
       "Programming Language": "C#",
       Frameworks: "ARCore, AR Foundation",
-      "Team Size": "5",
+      "Team Size": "6",
       "My Role": "Programmer, Technical Artist (shaders) & AR Integration"
     },
     links: [
@@ -905,8 +905,8 @@ const projects = [
       "Release Date": "December 24, 2023",
       Platform: "Web (PC)",
       Frameworks: "Phaser, Spring Boot",
-      "Team Size": "3",
-      "My Role": "Gameplay Programmer, Backend Developer & WebSocket Developer"
+      "Team Size": "4",
+      "My Role": "Lead Programmer"
     },
     links: [
       { label: "View on GitHub (online version)", url: "https://github.com/CarlosEscribanoGonzalez/Trouble-in-NPC-Town" },
