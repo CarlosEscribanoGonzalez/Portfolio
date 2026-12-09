@@ -6,13 +6,10 @@ body.modal-open { overflow: hidden; }
 
 p { text-align: justify; }
 
-.sort-bar { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 1.5rem; }
-.sort-bar select { padding: 0.4rem 0.7rem; border-radius: 0.4rem; font: inherit; }
-
 .empty-note { color: #999; font-style: italic; }
 
-.contact-list { display: flex; gap: 1.5rem; margin-top: 1rem; }
-.contact-list img { width: 3.75rem; height: 3.75rem; border-radius: 50%; }
+.contact-list { display: flex; gap: 1.5rem; }
+.contact-list img { width: 8rem; height: 8rem; border-radius: 50%; }
 
 /*SECTIONS*/
 section { padding: 3rem 1.5rem; max-width: min(90vw, 120rem); margin: 0rem 10rem; }
@@ -34,6 +31,10 @@ details[open] > summary::before { transform: rotate(45deg); }
 details > summary + * { margin-top: 1.5rem; }
 
 /*PROJECT*/
+#projects-header { display: flex; align-items: baseline; justify-content: flex-start; gap: 3rem; margin-bottom: 1.5rem; }
+.sort-bar { display: flex; align-items: baseline; gap: 0.6rem; margin: 0; }
+#sort-by { font-size: 1.25em; }
+.sort-bar select { padding: 0.4rem 0.7rem; border-radius: 0.4rem; font: inherit; }
 .project-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
 .project-card { cursor: pointer; }
 .project-thumb { width: 100%; aspect-ratio: 16 / 9; display: block; object-fit: cover; border-radius: 0.5rem; }
