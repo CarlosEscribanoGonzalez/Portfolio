@@ -314,15 +314,15 @@ const IN_PROGRESS = "in active development";
 const SORTS = {
   academic: {
     order: ["master", "jams", "degree"],
-    titles: { master: "Master's Degree", jams: "Game Jams", degree: "Bachelor's Degree" },
+    titles: { master: "Master's degree", jams: "Game jams", degree: "Bachelor's degree" },
   },
   type: {
     order: ["game", "app", "graphics", "simulation", "other"],
     titles: { game: "Games", app: "Apps", graphics: "Graphics",
-              simulation: "Physics & Simulation", other: "Other Software" },
+              simulation: "Physics & simulation", other: "Other software" },
   },
   language: { order: null, titles: {} },
-  date:     { order: null, titles: {"In active development": "In Active Development"} },
+  date:     { order: null, titles: {} },
 };
 function dateRank(value) {
   return value.trim().toLowerCase() === IN_PROGRESS ? Infinity : Number(value);

@@ -72,7 +72,7 @@ section { padding: 3rem 1.5rem; max-width: min(90vw, 120rem); margin: 0rem 10rem
   top: 0;
   z-index: 1;
   background-color: #fff;
-  padding: 1.5rem 0rem 1rem 0rem; 
+  padding: 1rem 0rem 0.5rem 0rem; 
 }
 .modal-header h2 { margin: 0; min-width: 0; }
 .modal-close {
@@ -105,7 +105,17 @@ section { padding: 3rem 1.5rem; max-width: min(90vw, 120rem); margin: 0rem 10rem
 .modal-link-btn { padding: 0.5rem 1rem; border: 1px solid currentColor; text-decoration: none; color: inherit; }
 #modal-details { padding-left: 1.125rem; }
 .modal-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.9rem 0; align-items: center; }
-.tag { padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; color: #fff; display: inline-flex; align-items: center; line-height: 1.2; }
+.tag { 
+  padding: 0.25rem 0.75rem; 
+  border-radius: 999px; 
+  font-size: 0.8rem; 
+  font-weight: 600; 
+  color: #fff; 
+  display: inline-flex; 
+  align-items: center; 
+  line-height: 1.2; 
+  text-transform: capitalize;
+}
 .tag-featured { background: #f1c40f; color: #222; }
 .tag-academic { background: #6c5ce7; }
 .tag-type     { background: #0b8a8a; }
