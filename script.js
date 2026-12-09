@@ -322,7 +322,7 @@ const SORTS = {
               simulation: "Physics & Simulation", other: "Other Software" },
   },
   language: { order: null, titles: {} },
-  date:     { order: null, titles: {} },
+  date:     { order: null, titles: {"In active development": "In Active Development"} },
 };
 function dateRank(value) {
   return value.trim().toLowerCase() === IN_PROGRESS ? Infinity : Number(value);
