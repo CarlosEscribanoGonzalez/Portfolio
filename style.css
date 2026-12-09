@@ -7,6 +7,7 @@ body.modal-open { overflow: hidden; }
 p { text-align: justify; }
 
 section { padding: 3rem 1.5rem; max-width: min(90vw, 120rem); margin: 0rem 10rem; }
+@media (max-width: 62.5em) { section { margin: 0 auto; } }
 
 .sort-bar { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 1.5rem; }
 .sort-bar select { padding: 0.4rem 0.7rem; border-radius: 0.4rem; font: inherit; }
