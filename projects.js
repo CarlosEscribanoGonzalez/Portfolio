@@ -202,7 +202,7 @@ const projects = [
       Technologies: ["GLFW", "GLM", "ImGUI"]
     },
     links: [
-      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Rendering-Techniques-in-Vulkan" }
+      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Rendering-Techniques" }
     ],
     badge: "c++.png",
   },
@@ -273,7 +273,7 @@ const projects = [
       "My Role": "Sole Programmer"
     },
     links: [
-      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Graphics-Pipeline-Stages-in-Unity" }
+      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Graphics-Pipeline-Stages" }
     ],
     badge: "unity.png",
   },
@@ -305,7 +305,7 @@ const projects = [
       Technologies: ["Unity", "Math.NET Numerics"]
     },
     links: [
-      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Mass-Spring-Cloth-Simulation" }
+      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Mass-Spring-Systems-and-Cloth-Simulation" }
     ],
     badge: "unity.png",
   },
@@ -335,7 +335,7 @@ const projects = [
       Technologies: ["Unity", "Math.NET Numerics"]
     },
     links: [
-      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Articulated-Rigid-Bodies-in-Unity" }
+      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Articulated-Rigid-Bodies" }
     ],
     badge: "unity.png",
   },
@@ -437,7 +437,7 @@ const projects = [
       Technologies: ["OpenCV", "ArUco", "OpenGL"]
     },
     links: [
-      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Tracking-Stereoscopy" }
+      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Tracking-and-Stereoscopy" }
     ],
     badge: "c++.png",
   },
@@ -462,7 +462,7 @@ const projects = [
       Technologies: "CUDA"
     },
     links: [
-      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Image-box-filtering-in-CUDA" }
+      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Parallel-Box-Filtering" }
     ],
     badge: "cuda.png",
   },
@@ -486,7 +486,7 @@ const projects = [
       Technologies: "CUDA"
     },
     links: [
-      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Tone-Mapping-in-CUDA" }
+      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Parallel-Tone-Mapping" }
     ],
     badge: "cuda.png",
   },
@@ -514,7 +514,7 @@ const projects = [
       "Date": "December 02, 2025",
     },
     links: [
-      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Warping-Morphing" }
+      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Warping-and-Morphing" }
     ],
     badge: "matlab.png",
   },
@@ -566,7 +566,7 @@ const projects = [
       Technologies: "PyTorch"
     },
     links: [
-      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Emoji-Classification-CNN" }
+      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Emoji-Classifier" }
     ],
     badge: "python.png",
   },
@@ -887,7 +887,7 @@ const projects = [
       Technologies: "Unity"
     },
     links: [
-      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Pathfinding-and-Q-Learning" }
+      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Pathfinding-and-Reinforcement-Learning" }
     ],
     badge: "unity.png",
   },
@@ -971,7 +971,7 @@ const projects = [
       "Team Size": "2"
     },
     links: [
-      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Space-Invaders-in-Own-Game-Engine" }
+      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Space-Invaders-in-Custom-Game-Engine" }
     ],
     badge: "c++.png",
   },
@@ -1052,7 +1052,7 @@ const projects = [
       Technologies: "Processing 4.5"
     },
     links: [
-      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Physics-in-Processing" }
+      { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Physics-Simulations" }
     ],
     badge: "processing.png",
   },
