@@ -6,9 +6,6 @@ body.modal-open { overflow: hidden; }
 
 p { text-align: justify; }
 
-section { padding: 3rem 1.5rem; max-width: min(90vw, 120rem); margin: 0rem 10rem; }
-@media (max-width: 62.5em) { section { padding: 3rem 0rem; margin: 0 auto; } }
-
 .sort-bar { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 1.5rem; }
 .sort-bar select { padding: 0.4rem 0.7rem; border-radius: 0.4rem; font: inherit; }
 
@@ -16,6 +13,25 @@ section { padding: 3rem 1.5rem; max-width: min(90vw, 120rem); margin: 0rem 10rem
 
 .contact-list { display: flex; gap: 1.5rem; margin-top: 1rem; }
 .contact-list img { width: 3.75rem; height: 3.75rem; border-radius: 50%; }
+
+/*SECTIONS*/
+section { padding: 3rem 1.5rem; max-width: min(90vw, 120rem); margin: 0rem 10rem; }
+@media (max-width: 62.5em) { section { padding: 3rem 0rem; margin: 0 auto; } }
+summary { display: inline-flex; align-items: center; gap: 0.8rem; cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary h2 { margin: 0; }
+summary::before {
+  content: "";
+  flex: none;
+  width: 0.6rem;
+  height: 0.6rem;
+  border: solid currentColor;
+  border-width: 0 0.2rem 0.2rem 0;
+  transform: rotate(-45deg);
+  transition: transform 0.2s;
+}
+details[open] > summary::before { transform: rotate(45deg); }
+details > summary + * { margin-top: 1.5rem; }
 
 /*PROJECT*/
 .project-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }

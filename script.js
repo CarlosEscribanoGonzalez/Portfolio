@@ -369,14 +369,17 @@ function renderProjects(dimension) {
     const group = projects.filter((p) => p.categories[dimension] === key);
     if (dimension === "date") group.sort((a, b) => detailDate(b) - detailDate(a));
     else group.sort(byBadgeThenDate);
-    const wrapper = document.createElement("div");
+    const wrapper = document.createElement("details");
     wrapper.className = "project-group";
+    wrapper.open = true;
+    const summary = document.createElement("summary");
     const title = document.createElement("h2");
     title.textContent = SORTS[dimension].titles[key] ?? key;
+    summary.appendChild(title);
     const grid = document.createElement("div");
     grid.className = "project-grid";
     renderSection(grid, group);
-    wrapper.append(title, grid);
+    wrapper.append(summary, grid);
     root.appendChild(wrapper);
   }
 }
