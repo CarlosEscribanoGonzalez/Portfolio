@@ -36,14 +36,14 @@ nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
 nav a:hover { color: var(--text); }
 
 /*HERO*/
-#hero h1 { font-size: 3rem; margin: 0; line-height: 1.1; }
+#hero h1 { font-size: 3rem; margin: 0; line-height: 1.1; padding: 3rem 0rem 0rem 0rem; }
 #hero .role { color: var(--accent); font-size: 1.4rem; font-weight: 600; margin: 0.5rem 0 1.5rem; }
 .hero-links { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .hero-links a { padding: 0.5rem 1.25rem; border: 1px solid var(--accent); border-radius: 0.5rem; text-decoration: none; font-weight: 600; transition: background 0.2s, color 0.2s; }
 .hero-links a:hover { background: var(--accent); color: #fff; }
 
 /*SECTIONS*/
-section { padding: 3rem 1.5rem; max-width: min(90vw, 120rem); margin: 0rem 10rem; }
+section { padding: 0.5rem 1.5rem 3rem 1.5rem; max-width: min(90vw, 120rem); margin: 0rem 10rem; }
 @media (max-width: 62.5em) { section { padding: 3rem 0rem; margin: 0 auto; } }
 section + section { border-top: 1px solid var(--line); }
 section p:last-child { margin-bottom: 0; }
@@ -67,7 +67,22 @@ details > summary + * { margin-top: 1.5rem; }
 #projects-header { display: flex; align-items: baseline; justify-content: flex-start; gap: 3rem; margin-bottom: 1.5rem; }
 .sort-bar { display: flex; align-items: baseline; gap: 0.6rem; margin: 0; }
 #sort-by { font-size: 1.25em; }
-.sort-bar select { padding: 0.4rem 0.7rem; border-radius: 0.4rem; font: inherit; background: var(--surface); color: var(--text); border: 1px solid var(--line); }
+.sort-bar select { 
+  padding: 0.4rem 0.7rem; 
+  border-radius: 0.4rem; 
+  font: inherit; 
+  background: var(--surface); 
+  color: var(--text); 
+  border: 1px solid var(--line); 
+  cursor: pointer;
+}
+@supports (appearance: base-select) {
+  .sort-bar select, .sort-bar select::picker(select) { appearance: base-select; }
+  .sort-bar select::picker(select) { background: var(--surface); border: 1px solid var(--line); border-radius: 0.4rem; padding: 0.25rem; }
+  .sort-bar option { padding: 0.4rem 0.7rem; border-radius: 0.3rem; cursor: pointer; }
+  .sort-bar option:hover, .sort-bar option:focus-visible { background: var(--accent); color: #fff; }
+  .sort-bar option:checked { font-weight: 600; }
+}
 .project-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
 .project-card { cursor: pointer; transition: transform 0.2s; }
 .project-card:hover { transform: translateY(-0.25rem); }
