@@ -4,6 +4,7 @@
   --text: #e8e9ec;
   --muted: #9aa0aa;
   --accent: #8b7cf6;
+  --accent-soft: color-mix(in srgb, var(--accent) 55%, white);
   --line: rgba(255, 255, 255, 0.08);
   color-scheme: dark;
 }
@@ -16,6 +17,7 @@ body.modal-open { overflow: hidden; }
 a { color: var(--accent); }
 
 p { text-align: justify; }
+b, strong {color: var(--accent-soft) }
 
 .empty-note { color: var(--muted); font-style: italic; }
 
@@ -36,8 +38,10 @@ nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
 nav a:hover { color: var(--text); }
 
 /*HERO*/
-#hero h1 { font-size: 3rem; margin: 0; line-height: 1.1; padding: 3rem 0rem 0rem 0rem; }
+#hero { display: flex; align-items: center; justify-content: flex-start; gap: 8rem; padding-top: 3rem; padding-bottom: 3rem; }
+#hero h1 { font-size: 3rem; margin: 0; line-height: 1.1; }
 #hero .role { color: var(--accent); font-size: 1.4rem; font-weight: 600; margin: 0.5rem 0 1.5rem; }
+.hero-photo { width: 14rem; height: 14rem; border-radius: 50%; object-fit: cover; flex: none; }
 .hero-links { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .hero-links a { padding: 0.5rem 1.25rem; border: 1px solid var(--accent); border-radius: 0.5rem; text-decoration: none; font-weight: 600; transition: background 0.2s, color 0.2s; }
 .hero-links a:hover { background: var(--accent); color: #fff; }
@@ -151,7 +155,7 @@ details > summary + * { margin-top: 1.5rem; }
   padding: 0;
   border: none;
   border-radius: 50%;
-  background: rgba(255,255,255,0);
+  background: transparent;
   color: var(--text);
   cursor: pointer;
   font-size: 3.5rem;
@@ -160,7 +164,7 @@ details > summary + * { margin-top: 1.5rem; }
   align-items: center;
   justify-content: center;
 }
-.modal-close:hover { background: rgba(255,255,255,0.15); }
+.modal-close:hover { background: color-mix(in srgb, var(--text) 18%, transparent); }
 #modal-image {
   flex: 1;
   min-width: 0;
@@ -187,10 +191,10 @@ details > summary + * { margin-top: 1.5rem; }
   text-transform: capitalize;
 }
 .tag-featured { background: #f1c40f; color: #222; }
-.tag-academic { background: #6c5ce7; }
-.tag-type     { background: #0b8a8a; }
-.tag-language { background: #d35400; }
-.tag-date     { background: #726f63; }
+.tag-academic { background: color-mix(in srgb, #6c5ce7 50%, transparent); }
+.tag-type     { background: color-mix(in srgb, #0b8a8a 50%, transparent); }
+.tag-language { background: color-mix(in srgb, #d35400 50%, transparent); }
+.tag-date     { background: color-mix(in srgb, #726f63 50%, transparent); }
 
 /*GALLERY*/
 .gallery { 
@@ -203,8 +207,8 @@ details > summary + * { margin-top: 1.5rem; }
 }
 .gallery-nav {
   flex: none;
-  background: rgba(255,255,255,0.12); 
-  color: #fff;
+  background: color-mix(in srgb, var(--text) 12%, transparent);
+  color: var(--text);
   border: none;
   width: clamp(2.2rem, 9cqw, 3.5rem); 
   height: clamp(2.2rem, 9cqw, 3.5rem); 
@@ -217,7 +221,7 @@ details > summary + * { margin-top: 1.5rem; }
   padding: 0;
   line-height: 1;
 }
-.gallery-nav:hover { background: rgba(255,255,255,0.25) }
+.gallery-nav:hover { background: color-mix(in srgb, var(--text) 25%, transparent); }
 .gallery.single .gallery-nav { display: none; }
 .gallery.loading #modal-image { opacity: 0; }
 .gallery.loading::after {

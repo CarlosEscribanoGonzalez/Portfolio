@@ -225,7 +225,7 @@ async function openProjectModal(projectId) {
   const formatValue = (v) => Array.isArray(v) ? v.join(", ") : v;
   document.getElementById("modal-details").innerHTML = fields
     .filter((f) => p.details && hasValue(p.details[f]))
-    .map((f) => `<li><strong>${f}:</strong> ${formatValue(p.details[f])}</li>`)
+    .map((f) => `<li><strong>${f}</strong>: ${formatValue(p.details[f])}</li>`)
     .join("");
 
   const linksBox = document.getElementById("modal-links");

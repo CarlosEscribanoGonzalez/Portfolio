@@ -42,7 +42,7 @@ const projects = [
       players take on the role of cultists racing to summon their deity before their opponent. 
       <br><br> 
       The core gameplay blends the agility of typing games with the tactical depth of a deck-builder. 
-      As players recite the ritual to summon their deity, every correct letter earns them <b>ink</b>, a resource they can 
+      As players recite the <b>ritual</b> to summon their deity, every correct letter earns them <b>ink</b>, a resource they can 
       spend on casting strategic <b>spells</b> to protect themselves, disrupt their rival's typing or attack them in real time. 
       Every mistake, however, raises their <b>corruption</b> level. A match can be won either by completing the ritual first 
       or by making the opponent's corruption bar overflow, whether through spells or through their own typing mistakes.`,
@@ -55,7 +55,7 @@ const projects = [
       Engine: "Unity",
       "Programming Language": "C#",
       Frameworks: "Netcode for GameObjects",
-      "Showcased At": "CyL Games Show 2026; Guerrilla Game Festival 2026; DEVOTION Game Fest 2026",
+      "Showcased At": "CyL Games Show 2026 (Zamora); Guerrilla Game Festival 2026 (Madrid); DEVOTION Game Fest 2026 (Valladolid)",
       "Team Size": "6",
       "My Role": "Game Designer, Gameplay/UI Programmer & Shader Artist"
     },
@@ -626,7 +626,7 @@ const projects = [
       "Release Date": "March 23, 2024",
       "Jam Duration": "15 days",
       "Ranking Obtained": "Second",
-      "Showcased At": "Indie Dev Day 2024",
+      "Showcased At": "Indie Dev Day 2024 (Barcelona)",
       Platform: "Windows",
       Engine: "Unity",
       "Programming Language": "C#",
