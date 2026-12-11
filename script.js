@@ -331,7 +331,14 @@ const newestFirst = (a, b) => dateRank(b) - dateRank(a);
 
 function detailDate(p) {
   if (p.categories.date.trim().toLowerCase() === IN_PROGRESS) return Infinity;
-  return Date.parse(p.details?.["Release Date"] ?? p.details?.["Date"]) || 0;
+  const raw = p.details?.["Release Date"] ?? p.details?.["Date"] ?? p.details?.["Internship Time"];
+  if (!raw) return 0;
+  const end = String(raw)
+    .replace(/\(.*?\)/g, "")
+    .split(/\s[-–—]\s/)
+    .pop()                    
+    .trim();
+  return Date.parse(end) || 0;
 }
 
 const BADGE_HEAD = ["unity", "phaser", "javascript", "c++", "cuda"];

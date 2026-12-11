@@ -589,7 +589,7 @@ const projects = [
       Studio: "Actrio Studio (Germany)",
       Language: "English",
       Genre: "Mystery & Detective, Narrative Adventure",
-      "Internship time": "February 1, 2025 - April 15, 2025 (300 hours)",
+      "Internship Time": "February 1, 2025 — April 15, 2025 (300 hours)",
       Platform: "PC, Nintendo Switch",
       Engine: "Unity",
       "Programming Language": "C#",

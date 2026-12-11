@@ -18,7 +18,7 @@ const TEMPLATES = /** @type {const} */ ({
 
     Internship: [
         "Studio",
-        "Internship time",
+        "Internship Time",
         "Genre",
         "Language",
         "Platform",
