@@ -93,7 +93,14 @@ details > summary + * { margin-top: 1.5rem; }
 .project-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
 .project-card { cursor: pointer; transition: transform 0.2s; }
 .project-card:hover { transform: translateY(-0.25rem); }
-.project-thumb { width: 100%; aspect-ratio: 16 / 9; display: block; object-fit: cover; border-radius: 0.5rem; box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.4); }
+.project-thumb { 
+  width: 100%; 
+  aspect-ratio: 16 / 9; 
+  display: block; 
+  object-fit: cover; 
+  border-radius: 0.5rem; 
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.4); 
+}
 .project-caption { padding: 0.5rem 0; }
 .project-title { font-weight: bold; transition: color 0.2s; }
 .project-card:hover .project-title { color: var(--accent); }
@@ -174,7 +181,7 @@ details > summary + * { margin-top: 1.5rem; }
   width: auto;
   margin: 0;
   aspect-ratio: 16 / 9;
-  object-fit: contain;
+  object-fit: fill;
   display: block;
 }
 #modal-links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
