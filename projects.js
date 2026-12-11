@@ -8,7 +8,7 @@
 * @typedef {{
 *   id: string,
 *   categories: {
-*     academic: ("featured"|"master"|"jams"|"degree"),
+*     academic: ("featured"|"master"|"internship"|"jams"|"degree"),
 *     language: string,
 *     type: ("game"|"app"|"graphics"|"simulation"|"other"),
 *     date: string
@@ -569,6 +569,38 @@ const projects = [
       { label: "View on GitHub", url: "https://github.com/CarlosEscribanoGonzalez/Emoji-Classifier" }
     ],
     badge: "python.png",
+  },
+
+  //INTERNSHIP
+{ //DAYDEAD
+    id: "daydead",
+    categories: {
+      academic: "internship",
+      language: "C#",
+      type: "game",
+      date: "2025"
+    },
+    title: "Detective of the Dead",
+    subtitle: "Detective game set in the Mexican afterworld",
+    description:
+      ``,
+    template: "Internship",
+    details: {
+      Studio: "Actrio Studio (Germany)",
+      Language: "English",
+      Genre: "Mystery & Detective, Narrative Adventure",
+      "Internship time": "February 1, 2025 - April 15, 2025 (300 hours)",
+      Platform: "PC, Nintendo Switch",
+      Engine: "Unity",
+      "Programming Language": "C#",
+      "Team Size": "7",
+      "My Role": "Gameplay, Graphics & Tools Programmer",
+      Technologies: "Adventure Creator, Amplify Shader Editor"
+    },
+    links: [
+      { label: "View on Steam", url: "https://store.steampowered.com/app/3084040/Detective_of_the_Dead/" }
+    ],
+    badge: "unity.png",
   },
 
   //JAMS:

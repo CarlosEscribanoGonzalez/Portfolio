@@ -313,8 +313,8 @@ validateProjects();
 const IN_PROGRESS = "in active development";
 const SORTS = {
   academic: {
-    order: ["master", "jams", "degree"],
-    titles: { master: "Master's degree", jams: "Game jams", degree: "Bachelor's degree" },
+    order: ["master", "internship", "jams", "degree"],
+    titles: { master: "Master's degree", internship: "Internship", jams: "Game jams", degree: "Bachelor's degree" },
   },
   type: {
     order: ["game", "app", "graphics", "simulation", "other"],

@@ -62,6 +62,19 @@ const galleryManifest = {
     "assets/graphics-pipeline/4.gif",
     "assets/graphics-pipeline/5.gif"
   ],
+  "cloth-simulation": [
+    "assets/cloth-simulation/cover.png",
+    "assets/cloth-simulation/1.gif",
+    "assets/cloth-simulation/2.gif",
+    "assets/cloth-simulation/3.gif",
+    "assets/cloth-simulation/4.gif"
+  ],
+  "articulated-rb": [
+    "assets/articulated-rb/cover.png",
+    "assets/articulated-rb/1.gif",
+    "assets/articulated-rb/2.gif",
+    "assets/articulated-rb/3.gif"
+  ],
   "path-tracer": [
     "assets/path-tracer/cover.png",
     "assets/path-tracer/1.png",
@@ -77,30 +90,29 @@ const galleryManifest = {
     "assets/fluid-simulation/1.gif",
     "assets/fluid-simulation/2.gif"
   ],
+  "algorithms-meshes": [
+    "assets/algorithms-meshes/cover.png",
+    "assets/algorithms-meshes/1.gif",
+    "assets/algorithms-meshes/2.png",
+    "assets/algorithms-meshes/3.png"
+  ],
+  "tracking-stereoscopy": [
+    "assets/tracking-stereoscopy/cover.png",
+    "assets/tracking-stereoscopy/1.gif",
+    "assets/tracking-stereoscopy/2.gif",
+    "assets/tracking-stereoscopy/3.gif",
+    "assets/tracking-stereoscopy/4.png"
+  ],
   "box-filtering": [
     "assets/box-filtering/cover.png",
     "assets/box-filtering/1.gif",
     "assets/box-filtering/2.gif",
     "assets/box-filtering/3.gif"
   ],
-  "cloth-simulation": [
-    "assets/cloth-simulation/cover.png",
-    "assets/cloth-simulation/1.gif",
-    "assets/cloth-simulation/2.gif",
-    "assets/cloth-simulation/3.gif",
-    "assets/cloth-simulation/4.gif"
-  ],
-  "articulated-rb": [
-    "assets/articulated-rb/cover.png",
-    "assets/articulated-rb/1.gif",
-    "assets/articulated-rb/2.gif",
-    "assets/articulated-rb/3.gif"
-  ],
-  "algorithms-meshes": [
-    "assets/algorithms-meshes/cover.png",
-    "assets/algorithms-meshes/1.gif",
-    "assets/algorithms-meshes/2.png",
-    "assets/algorithms-meshes/3.png"
+  "tonemapping-cuda": [
+    "assets/tonemapping-cuda/cover.png",
+    "assets/tonemapping-cuda/1.jpg",
+    "assets/tonemapping-cuda/2.jpg"
   ],
   "warping-morphing": [
     "assets/warping-morphing/cover.png",
@@ -119,17 +131,14 @@ const galleryManifest = {
     "assets/emoji-classifier/2.png",
     "assets/emoji-classifier/3.png"
   ],
-  "tracking-stereoscopy": [
-    "assets/tracking-stereoscopy/cover.png",
-    "assets/tracking-stereoscopy/1.gif",
-    "assets/tracking-stereoscopy/2.gif",
-    "assets/tracking-stereoscopy/3.gif",
-    "assets/tracking-stereoscopy/4.png"
-  ],
-  "tonemapping-cuda": [
-    "assets/tonemapping-cuda/cover.png",
-    "assets/tonemapping-cuda/1.jpg",
-    "assets/tonemapping-cuda/2.jpg"
+  "daydead": [
+    "assets/daydead/cover.png",
+    "assets/daydead/1.gif",
+    "assets/daydead/2.gif",
+    "assets/daydead/3.gif",
+    "assets/daydead/4.gif",
+    "assets/daydead/5.jpg",
+    "assets/daydead/6.jpg"
   ],
   "the-other-side": [
     "assets/the-other-side/cover.png",
@@ -183,13 +192,6 @@ const galleryManifest = {
     "assets/indie-studio/4.gif",
     "assets/indie-studio/5.gif"
   ],
-  "tinpct": [
-    "assets/tinpct/cover.png",
-    "assets/tinpct/1.gif",
-    "assets/tinpct/2.gif",
-    "assets/tinpct/3.png",
-    "assets/tinpct/4.png"
-  ],
   "cuestion-de-pinos": [
     "assets/cuestion-de-pinos/cover.png",
     "assets/cuestion-de-pinos/1.gif",
@@ -221,13 +223,20 @@ const galleryManifest = {
     "assets/pathfinding/2.gif",
     "assets/pathfinding/3.gif"
   ],
-  "space-invaders": [
-    "assets/space-invaders/cover.png",
-    "assets/space-invaders/1.gif"
+  "tinpct": [
+    "assets/tinpct/cover.png",
+    "assets/tinpct/1.gif",
+    "assets/tinpct/2.gif",
+    "assets/tinpct/3.png",
+    "assets/tinpct/4.png"
   ],
   "gameoflife": [
     "assets/gameoflife/cover.png",
     "assets/gameoflife/1.gif"
+  ],
+  "space-invaders": [
+    "assets/space-invaders/cover.png",
+    "assets/space-invaders/1.gif"
   ],
   "arkanoid": [
     "assets/arkanoid/cover.png",

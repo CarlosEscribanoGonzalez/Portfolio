@@ -16,6 +16,20 @@ const TEMPLATES = /** @type {const} */ ({
         "My Role",
     ],
 
+    Internship: [
+        "Studio",
+        "Internship time",
+        "Genre",
+        "Language",
+        "Platform",
+        "Engine",
+        "Programming Language",
+        "Frameworks",
+        "Technologies",
+        "Team Size",
+        "My Role",
+    ],
+
     Apps: [
         "Status",
         "Release Date",
