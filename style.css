@@ -245,13 +245,30 @@ details > summary + * { margin-top: 1.5rem; }
 @keyframes gallery-spin { to { transform: rotate(360deg); } }
 
 /*CONTACT*/
-#contact-form { display: flex; flex-direction: column; gap: 1rem; max-width: 36rem; margin-top: 1.5rem; }
+#contact h1{ text-align: center; }
+#contact-form { display: flex; flex-direction: column; gap: 1rem; max-width: 30rem; margin: 1.5rem auto 0; }
 #contact-form label { display: flex; flex-direction: column; gap: 0.35rem; font-weight: 600; }
 #contact-form input[type="text"], #contact-form input[type="email"], #contact-form textarea {
-  padding: 0.6rem 0.8rem; border-radius: 0.5rem; border: 1px solid var(--line);
-  background: var(--surface); color: var(--text); font: inherit;
+  padding: 0.6rem 0.8rem; 
+  border-radius: 0.5rem; 
+  border: 1px solid var(--line);
+  background: var(--surface); 
+  color: var(--text); font: inherit;
 }
 #contact-form input:focus, #contact-form textarea:focus { outline: 2px solid var(--accent); }
-#contact-form button { align-self: flex-start; padding: 0.6rem 1.4rem; border: 1px solid var(--accent); border-radius: 0.5rem; background: transparent; color: var(--accent); font: inherit; font-weight: 600; cursor: pointer; transition: background 0.2s, color 0.2s; }
+#contact-form button { 
+  align-self: center; 
+  padding: 0.6rem 1.4rem; 
+  border: 1px solid var(--accent); 
+  border-radius: 0.5rem; 
+  background: transparent; 
+  color: var(--accent); 
+  font: inherit; 
+  font-weight: 600; 
+  cursor: pointer; 
+  transition: background 0.2s, 
+  color 0.2s; 
+}
 #contact-form button:hover { background: var(--accent); color: #fff; }
 .hidden-field { display: none; }
+#contact-status { align-self: center; color: var(--accent-soft); padding: 0; margin: 0; }
