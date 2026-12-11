@@ -10,9 +10,11 @@
 </head>
 <body>
   <nav>
-    <a href="#about">About</a>
-    <a href="#featured">Featured</a>
-    <a href="#projects">Projects</a>
+    <a href="#hero">Home</a>
+    <a href="#about">About me</a>
+    <a href="#featured">Featured projects</a>
+    <a href="#projects">All projects</a>
+    <a href="#contact">Contact</a>
   </nav>
 
   <!-- HERO -->
@@ -26,6 +28,10 @@
         <a target="_blank" href="https://www.linkedin.com/in/carlos-escribano-gonz%C3%A1lez-bb58293a1/">LinkedIn</a>
       </div>
     </div>
+    <a class="hero-cv" href="assets/CV.pdf" target="_blank" rel="noopener">
+      <img src="assets/cv_preview.png" alt="Resume">
+      <span>See resume</span>
+    </a>
     <img class = "hero-photo" src = "assets/me.jpg">
   </section>
 
@@ -62,6 +68,20 @@
       </div>
     </div>
     <div id="projects-root"></div>
+  </section>
+
+  <section id="contact">
+    <h1>Contact me</h1>
+    <form id="contact-form">
+      <input type="hidden" name="access_key" value="1ea74386-4f00-4bf5-81ed-2ea78e26ff1c">
+      <input type="checkbox" name="botcheck" class="hidden-field" tabindex="-1" autocomplete="off">
+      <label>Name <input type="text" name="name" required></label>
+      <label>Email <input type="email" name="email" required></label>
+      <label>Subject <input type="text" name="subject" required></label>
+      <label>Message <textarea name="message" rows="5" required></textarea></label>
+      <button type="submit">Send message</button>
+      <p id="contact-status" role="status"></p>
+    </form>
   </section>
 
   <!-- MODAL -->

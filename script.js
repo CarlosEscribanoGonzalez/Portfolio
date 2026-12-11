@@ -406,3 +406,27 @@ renderSection(
 );
 renderProjects(sortSelect.value);
 Promise.all(coverPromises).then(warmUpSecondImages);
+
+//Contact:
+const contactForm = document.getElementById("contact-form");
+const contactStatus = document.getElementById("contact-status");
+contactForm.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  contactStatus.textContent = "Sending...";
+  try {
+    const res = await fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      headers: { Accept: "application/json" },
+      body: new FormData(contactForm),
+    });
+    const data = await res.json();
+    if (data.success) {
+      contactStatus.textContent = "Message sent. Thank you!";
+      contactForm.reset();
+    } else {
+      contactStatus.textContent = "Something went wrong. Please try again.";
+    }
+  } catch (err) {
+    contactStatus.textContent = "Something went wrong. Please try again.";
+  }
+});
