@@ -437,3 +437,14 @@ contactForm.addEventListener("submit", async (e) => {
     contactStatus.textContent = "Something went wrong. Please try again.";
   }
 });
+
+//Hero
+const roleEl = document.querySelector("#hero .role");
+function layoutRole() {
+  roleEl.classList.remove("stacked");
+  const first = roleEl.children[0], second = roleEl.children[2];
+  if (second.offsetTop > first.offsetTop) roleEl.classList.add("stacked");
+}
+layoutRole();
+window.addEventListener("resize", layoutRole);
+if (document.fonts) document.fonts.ready.then(layoutRole);
