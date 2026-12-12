@@ -143,7 +143,7 @@ const projects = [
     title: "ARTabletop",
     subtitle: "Augmented reality app for creating and playing tabletop games",
     description:
-      `This lightweight Android app lets users turn any surface into a game board using <b>augmented reality</b>. 
+      `ARTabletop is a lightweight Android app that lets users turn any surface into a game board using <b>augmented reality</b>. 
       Simply printing a few markers and using a phone’s camera can unlock endless possibilities. 
       <ul>
       <li><b>Custom tabletop games</b>:
@@ -583,7 +583,17 @@ const projects = [
     title: "Detective of the Dead",
     subtitle: "Detective game set in the Mexican afterworld",
     description:
-      ``,
+      `Detective of the Dead is a <b>mystery and detective narrative adventure</b> set in the Mexican 
+      afterlife, where the player takes the role of Alejandro: a dead detective who must 
+      <b>save the Day of the Dead</b> while searching for his killers. 
+      <br><br>
+      During the day, the player prepares tacos for the suspects: the better the cooking, 
+      the more they reveal. At night, the investigation continues through puzzles, with the player being
+      able to <b>alternate between Alejandro and Xolo</b>, his magical dog, to solve them.
+      <br><br>
+      I worked on this project as part of a <b>curricular internship</b> during the fourth year of 
+      my bachelor's degree. The opportunity arose at Indie Dev Day 2024, where I met <b>Actrio Studio</b>'s
+      CEO while presenting a game jam project. The <b>300 hours</b> of the internship were completed remotely.`,
     template: "Internship",
     details: {
       Studio: "Actrio Studio (Germany)",
@@ -615,7 +625,7 @@ const projects = [
     title: "The Other Side",
     subtitle: "Horror game where sound is the only way to navigate",
     description:
-      `A <b>horror</b> and <b>suspense</b> game in which the player must solve puzzles by alternating between 
+      `The Other Side is a <b>horror</b> and <b>suspense</b> game in which the player must solve puzzles by alternating between 
       reality and <i>The Other Side</i>: a dark realm where <b>sound is the only way to navigate</b>.
       <br><br>
       However, sound comes at a cost: unseen threats lurking in this realm can hear the player, 
@@ -934,7 +944,7 @@ const projects = [
     title: "Trouble in NPC Town",
     subtitle: "Asymmetric two-player online browser game with Phaser",
     description:
-      `Two-player <b>hide-and-seek</b> browser game made with Phaser, where one player pretends to be an NPC and the other has to find and shoot them. 
+      `Trouble in NPC Town is a two-player <b>hide-and-seek</b> browser game made with Phaser, where one player pretends to be an NPC and the other has to find and shoot them. 
       The game uses a Spring Boot server with a <b>REST API</b> for user accounts and <b>WebSockets</b> for the real-time game logic.`,
     template: "Games",
     details: {
