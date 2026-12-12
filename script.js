@@ -452,13 +452,13 @@ if (document.fonts) document.fonts.ready.then(layoutRole);
 //Navigation:
 const nav = document.querySelector("nav");
 function layoutNav() {
-  navEl.classList.remove("stacked");
-  const cs = getComputedStyle(navEl);
-  const available = navEl.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  nav.classList.remove("stacked");
+  const cs = getComputedStyle(nav);
+  const available = nav.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
   const gap = parseFloat(cs.columnGap) || 0;
-  const links = [...navEl.children];
+  const links = [...nav.children];
   const needed = links.reduce((sum, a) => sum + a.getBoundingClientRect().width, 0) + gap * (links.length - 1);
-  if (needed > available) navEl.classList.add("stacked");
+  if (needed > available) nav.classList.add("stacked");
 }
 layoutNav();
 window.addEventListener("resize", layoutNav);
