@@ -438,7 +438,7 @@ contactForm.addEventListener("submit", async (e) => {
   }
 });
 
-//Hero
+//Hero:
 const roleEl = document.querySelector("#hero .role");
 function layoutRole() {
   roleEl.classList.remove("stacked");
@@ -448,3 +448,13 @@ function layoutRole() {
 layoutRole();
 window.addEventListener("resize", layoutRole);
 if (document.fonts) document.fonts.ready.then(layoutRole);
+
+//Navigation:
+const nav = document.querySelector("nav");
+function layoutNav() {
+  nav.classList.remove("stacked");
+  if (nav.scrollWidth > nav.clientWidth) nav.classList.add("stacked");
+}
+layoutNav();
+window.addEventListener("resize", layoutNav);
+if (document.fonts) document.fonts.ready.then(layoutNav);

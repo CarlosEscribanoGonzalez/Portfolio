@@ -35,8 +35,9 @@ nav {
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
 }
-nav a { color: var(--muted); text-decoration: none; font-weight: 600; text-align: center; line-height: 1.2; }
-nav a:hover { color: var(--text); }
+nav a { color: var(--muted); text-decoration: none; font-weight: 600; text-align: center; line-height: 1.2; white-space: nowrap; }
+nav.stacked { justify-content: space-evenly; gap: 0.5rem; }
+nav.stacked a { white-space: normal; width: min-content; flex: none; }
 
 /*HERO*/
 #hero { 
