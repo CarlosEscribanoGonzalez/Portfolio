@@ -35,7 +35,45 @@ nav {
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
 }
-nav a { color: var(--muted); text-decoration: none; font-weight: 600; text-align: center; line-height: 1.2; white-space: nowrap; }
+nav a { 
+  color: var(--muted); 
+  text-decoration: none; 
+  font-weight: 600; 
+  text-align: center; 
+  line-height: 1.2; 
+  white-space: nowrap; 
+  position: relative;
+  transition: color 0.2s ease;
+}
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -0.3rem;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transition: transform 0.25s ease;
+}
+nav a:hover,
+nav a:focus-visible {
+  color: var(--text);
+}
+nav a:hover::after,
+nav a:focus-visible::after {
+  transform: scaleX(1);
+}
+nav a[aria-current="true"] {
+  color: var(--accent);
+}
+nav a[aria-current="true"]::after {
+  transform: scaleX(1);
+}
+@media (prefers-reduced-motion: reduce) {
+  nav a, nav a::after { transition: none; }
+}
 nav.stacked { justify-content: space-evenly; gap: 0.5rem; }
 nav.stacked a { white-space: normal; width: min-content; flex: none; }
 

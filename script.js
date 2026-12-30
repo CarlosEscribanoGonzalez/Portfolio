@@ -463,3 +463,68 @@ function layoutNav() {
 layoutNav();
 window.addEventListener("resize", layoutNav);
 if (document.fonts) document.fonts.ready.then(layoutNav);
+
+const navLinks = [...document.querySelectorAll('nav a[href^="#"]')];
+const navTargets = navLinks.map(a => document.querySelector(a.getAttribute("href")));
+let spyQueued = false;
+let spyLocked = false;
+let spyTimer;
+
+function setActive(index) {
+  navLinks.forEach((a, i) => {
+    if (i === index) a.setAttribute("aria-current", "true");
+    else a.removeAttribute("aria-current");
+  });
+}
+
+function updateActiveLink() {
+  spyQueued = false;
+  if (spyLocked) return;
+  const offset = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) + 20;
+  let current = -1;
+  navTargets.forEach((t, i) => {
+    if (t && t.getBoundingClientRect().top <= offset) current = i;
+  });
+  if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+    current = navLinks.length - 1;
+  }
+  setActive(current);
+}
+
+function queueUpdate() {
+  if (spyQueued) return;
+  spyQueued = true;
+  requestAnimationFrame(updateActiveLink);
+}
+
+function unlockLater() {
+  clearTimeout(spyTimer);
+  spyTimer = setTimeout(() => {
+    spyLocked = false;
+    queueUpdate();
+  }, 150);
+}
+
+navLinks.forEach((a, i) => {
+  a.addEventListener("click", () => {
+    spyLocked = true;
+    setActive(i);
+    unlockLater();
+  });
+});
+
+window.addEventListener("scroll", () => {
+  if (spyLocked) unlockLater();
+  else queueUpdate();
+}, { passive: true });
+window.addEventListener("resize", queueUpdate);
+["wheel", "touchstart", "keydown"].forEach(ev =>
+  window.addEventListener(ev, () => {
+    if (spyLocked) {
+      spyLocked = false;
+      clearTimeout(spyTimer);
+      queueUpdate();
+    }
+  }, { passive: true })
+);
+updateActiveLink();
