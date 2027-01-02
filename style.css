@@ -415,7 +415,7 @@ details > summary + * { margin-top: 1.5rem; }
   #modal-image { width: 100%; }
   #modal-details { padding-left: 1rem; }
 
-  #contact-form { max-width: 5%; }
+  #contact-form { max-width: 95%; }
 }
 
 @media (max-width: 22.5em) {
