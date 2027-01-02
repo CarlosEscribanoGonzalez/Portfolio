@@ -405,7 +405,9 @@ details > summary + * { margin-top: 1.5rem; }
     position: absolute; 
     top: 50%; 
     transform: translateY(-50%); 
-    width: 2.5rem; height: 2.5rem; 
+    z-index: 1; 
+    width: 2.5rem; 
+    height: 2.5rem; 
     font-size: 1.25rem; 
     background: rgba(0, 0, 0, 0.55); 
     color: #fff; 
